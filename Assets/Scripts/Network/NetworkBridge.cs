@@ -1,0 +1,1 @@
+namespace NoMansSector { public class NetworkBridge { public bool IsOnline=>false; public string Status=>"Offline skirmish ready. NGO and Relay integration hooks pending."; public void Host(){} public void Join(string address="localhost"){} } }
